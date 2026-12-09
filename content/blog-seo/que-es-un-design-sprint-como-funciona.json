@@ -1,0 +1,44 @@
+{
+ "slug": "que-es-un-design-sprint-como-funciona",
+ "title": "Qué es un Design Sprint y cómo funciona: validar una idea en 5 días",
+ "date": "2026-12-13T09:00:00",
+ "modified": "2026-12-13T09:00:00",
+ "excerpt": "En cinco días, un equipo pequeño define un reto, explora soluciones, decide, construye un prototipo realista y lo prueba con usuarios. Así funciona y cuándo conviene.",
+ "category": "Innovación y transformación digital",
+ "image": {
+  "src": "/media/2026-12-hermes-espacio-de-trabajo.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Espacio de trabajo de Hermes: consultar, redactar, transcribir y vigilar"
+ },
+ "seo": {
+  "title": "Qué es un Design Sprint y cómo funciona | Agencia IDP",
+  "description": "El Design Sprint es un proceso de 5 días para pasar de un reto de negocio a un prototipo probado con usuarios. Etapas, participantes y cuándo usarlo.",
+  "image": "/media/2026-12-hermes-espacio-de-trabajo.webp"
+ },
+ "html": "<p class=\"answer\"><strong>Un Design Sprint es un proceso de cinco días para pasar de un reto de negocio a un prototipo probado con usuarios reales.</strong> Un equipo pequeño entiende el problema, explora soluciones, elige una, construye un prototipo realista y lo pone frente a cinco clientes. Sirve para decidir qué construir antes de invertir semanas y presupuesto en desarrollo.</p>\n\n<h2>De dónde viene</h2>\n<p>El método lo formalizó Jake Knapp en Google Ventures (GV) y lo popularizó el libro <em>Sprint</em>, de 2016. Desde entonces lo usan startups y grandes empresas para reducir el riesgo de lanzar productos. En Agencia IDP es la base de nuestra fase <a href=\"/design-sprint-ideacion-de-producto/\">Idear</a>.</p>\n\n<h2>Los cinco días</h2>\n<table><thead><tr><th>Día</th><th>Objetivo</th><th>Resultado</th></tr></thead><tbody>\n<tr><td>Lunes: entender</td><td>Definir la meta de largo plazo, mapear el problema y elegir un foco</td><td>Un objetivo, las preguntas del sprint y un punto del recorrido del cliente</td></tr>\n<tr><td>Martes: idear</td><td>Revisar ideas existentes y bocetar soluciones de forma individual</td><td>Varias propuestas detalladas</td></tr>\n<tr><td>Miércoles: decidir</td><td>Evaluar las propuestas y elegir con criterio</td><td>Una solución y un guion paso a paso del prototipo</td></tr>\n<tr><td>Jueves: prototipar</td><td>Construir una fachada realista</td><td>Un prototipo listo para probar, por ejemplo en Figma</td></tr>\n<tr><td>Viernes: probar</td><td>Entrevistas con cinco clientes reales</td><td>Patrones de lo que funciona y lo que no</td></tr>\n</tbody></table>\n<p>¿Por qué cinco usuarios? Porque con cinco entrevistas suelen aparecer los patrones principales; más allá, cada entrevista aporta cada vez menos hallazgos nuevos.</p>\n\n<h2>Quiénes participan</h2>\n<ul>\n<li><strong>El decisor:</strong> quien tiene la última palabra, idealmente presente todo el sprint.</li>\n<li><strong>Negocio o ventas:</strong> conoce la rentabilidad y las objeciones de los clientes.</li>\n<li><strong>Experto en el cliente:</strong> servicio al cliente, operaciones o el propio fundador.</li>\n<li><strong>Diseño y tecnología:</strong> saben qué es posible y cómo prototiparlo.</li>\n<li><strong>Facilitador:</strong> mantiene el tiempo, el foco y las reglas.</li>\n</ul>\n<p>Lo ideal son entre cuatro y siete personas. Más gente vuelve lenta cada decisión.</p>\n\n<h2>Cuándo conviene hacer un Design Sprint</h2>\n<ul>\n<li>Antes de invertir en un producto o funcionalidad nueva de alto costo.</li>\n<li>Cuando el equipo está bloqueado con opiniones distintas y sin datos.</li>\n<li>Para validar una propuesta de valor con clientes antes de un <a href=\"/que-es-un-mvp-guia-definitiva-startups-colombia/\">MVP</a>.</li>\n<li>Para redefinir un flujo crítico: registro, compra, cotización o atención.</li>\n<li>Cuando una empresa tradicional quiere explorar un negocio digital nuevo.</li>\n</ul>\n<h3>Cuándo no</h3>\n<ul>\n<li>Si el problema ya está claro y solo falta ejecutar.</li>\n<li>Si el reto es demasiado amplio (\"transformar la empresa\").</li>\n<li>Si el decisor no puede participar.</li>\n</ul>\n\n<h2>Design Sprint, prototipo y MVP</h2>\n<figure><img alt=\"Consulta en Hermes: la respuesta muestra las fuentes consultadas, como la Ley 80 de 1993 y el Consejo de Estado\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-hermes-consulta-con-fuentes.webp\" width=\"1600\"/><figcaption>Hermes: del prototipo en Figma a producción en 12 semanas · hermeslegal.ai</figcaption></figure>\n<table><thead><tr><th></th><th>Design Sprint</th><th>MVP</th></tr></thead><tbody>\n<tr><td>Qué es</td><td>Proceso para decidir qué construir</td><td>Producto funcional mínimo</td></tr>\n<tr><td>Duración</td><td>5 días</td><td>Semanas</td></tr>\n<tr><td>Qué prueba</td><td>Si la solución se entiende y atrae</td><td>Si la gente la usa y paga</td></tr>\n<tr><td>Riesgo que reduce</td><td>Construir lo equivocado</td><td>Que no exista un negocio</td></tr>\n</tbody></table>\n<p>Lo más eficiente es encadenarlos. En <a href=\"/caso-de-exito-hermes-plataforma-legaltech-ia/\">Hermes</a>, una fase de consultoría con prototipos interactivos en Figma definió el producto antes del código, y la plataforma llegó a producción en 12 semanas. En <a href=\"/caso-de-exito-sst-market-marketplace-ia-venture-lab/\">SST Market</a>, la cocreación inicial fijó un MVP enfocado que luego se probó en el mercado.</p>\n\n<h2>Variantes que usamos</h2>\n<ul>\n<li><strong>Sprint comprimido:</strong> cuatro días, para equipos con experiencia.</li>\n<li><strong>Sprint remoto:</strong> con pizarras digitales y sesiones más cortas.</li>\n<li><strong>Sprint de innovación corporativa:</strong> con foco en un nuevo modelo de negocio; lo explicamos en <a href=\"/eficiente-lean-startup-corporativo-metodos/\">lean startup corporativo</a>.</li>\n</ul>\n\n<h2>Cómo prepararte</h2>\n<ol>\n<li>Define un reto concreto y el decisor.</li>\n<li>Bloquea la agenda del equipo para toda la semana.</li>\n<li>Recluta desde ya a los cinco clientes del viernes.</li>\n<li>Reúne datos previos: métricas, quejas, investigaciones.</li>\n<li>Acuerda qué decisión se tomará con el resultado.</li>\n</ol>\n\n<h2>¿Quieres validar tu idea en una semana?</h2>\n<p>En Agencia IDP facilitamos Design Sprints y los conectamos con el desarrollo y la validación en el mercado. Conoce nuestro servicio de <a href=\"/design-sprint-ideacion-de-producto/\">Design Sprint e ideación de producto</a> o <a href=\"/contacto/\">agenda una conversación</a>.</p>",
+ "faqs": [
+  {
+   "q": "¿Qué es un Design Sprint?",
+   "a": "Es un proceso de cinco días creado en Google Ventures para responder preguntas críticas de negocio mediante diseño, prototipado y pruebas con usuarios reales, antes de invertir en desarrollo."
+  },
+  {
+   "q": "¿Quiénes participan en un Design Sprint?",
+   "a": "Un equipo de hasta siete personas: quien toma la decisión final, alguien de negocio o ventas, alguien que conozca al cliente, perfiles de diseño y tecnología, y un facilitador."
+  },
+  {
+   "q": "¿Qué se obtiene al final de un Design Sprint?",
+   "a": "Un prototipo realista probado con cinco usuarios, un registro de lo que funcionó y lo que no, y una decisión informada sobre si construir, ajustar o descartar la idea."
+  },
+  {
+   "q": "¿Cuál es la diferencia entre un Design Sprint y un MVP?",
+   "a": "El Design Sprint prueba una idea con un prototipo que simula el producto, en días. El MVP es un producto funcional que usuarios reales usan y pagan, y toma semanas. El sprint suele ir antes del MVP."
+  }
+ ],
+ "sources": [
+  {
+   "label": "GV, The Design Sprint",
+   "url": "https://www.gv.com/sprint/"
+  }
+ ]
+}

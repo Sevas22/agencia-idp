@@ -6,6 +6,7 @@ import { ReadingProgress, Toc } from '@/components/blog-client'
 import { BlogCta, PostGrid, SectionHead } from '@/components/blog-ui'
 import { FaqList } from '@/components/nx'
 import { nxPages } from '@/components/nx-subpages'
+import { PageSchema } from '@/components/service-schema'
 import { buildMetadata, formatDate, getPage, getPageSlugs, getPost, getPosts } from '@/lib/content'
 import { clusterOf, withAnchors } from '@/lib/blog'
 import { categoryByName, categoryPath } from '@/lib/blog-categories'
@@ -36,7 +37,13 @@ export default async function SlugPage({ params }: Props) {
   if (isPage(slug)) {
     const Composed = nxPages[slug]
     if (!Composed) notFound()
-    return <Composed page={getPage(slug)} />
+    const page = getPage(slug)
+    return (
+      <>
+        <Composed page={page} />
+        <PageSchema slug={slug} page={page} pathname={`/${slug}/`} lang="es" />
+      </>
+    )
   }
 
   const posts = await getPosts()
@@ -209,7 +216,7 @@ export default async function SlugPage({ params }: Props) {
       )}
 
       <BlogCta href={service.href} label={service.label} title="¿Quieres aplicarlo en tu empresa?" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\u003c') }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
     </div>
   )
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { ContactPage } from '@/components/contact-page'
 import { nxPages } from '@/components/nx-subpages'
+import { PageSchema } from '@/components/service-schema'
 import { PhasePage, phaseMetadata, type PhaseKey } from '@/components/phase-page'
 import { PricingPage } from '@/components/pricing-page'
 import { FaqPage, faqSeo } from '@/components/faq-page'
@@ -48,5 +49,11 @@ export default async function EnglishPage({ params }: Props) {
   const esSlug = esSlugOf(key)
   const Composed = nxPages[esSlug]
   if (!Composed) notFound()
-  return <Composed page={getPage(esSlug)} />
+  const page = getPage(esSlug)
+  return (
+    <>
+      <Composed page={page} />
+      <PageSchema slug={esSlug} page={page} pathname={routes[key][1]} lang="en" />
+    </>
+  )
 }

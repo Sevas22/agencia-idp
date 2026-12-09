@@ -56,12 +56,12 @@ const toPost = (r: Row): DbPost => ({
 /** Publicados, del más reciente al más antiguo (sin el HTML, para listados). */
 export async function listPublished() {
   const rows = await db()`select id, slug, title, excerpt, '' as html, category, status, keywords, seo_title, seo_description, image, '[]'::jsonb as faqs, '[]'::jsonb as sources, published_at, created_at, updated_at
-    from blog_posts where status = 'published' order by published_at desc nulls last`
+    from blog_posts where status = 'published' and (published_at is null or published_at <= now()) order by published_at desc nulls last`
   return rows.map(toPost)
 }
 
 export async function findPublished(slug: string) {
-  const rows = await db()`select * from blog_posts where slug = ${slug} and status = 'published' limit 1`
+  const rows = await db()`select * from blog_posts where slug = ${slug} and status = 'published' and (published_at is null or published_at <= now()) limit 1`
   return rows[0] ? toPost(rows[0]) : null
 }
 

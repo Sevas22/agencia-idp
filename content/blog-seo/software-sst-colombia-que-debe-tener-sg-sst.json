@@ -1,0 +1,52 @@
+{
+ "slug": "software-sst-colombia-que-debe-tener-sg-sst",
+ "title": "Software para SST en Colombia: qué debe tener para gestionar el SG-SST",
+ "date": "2026-12-11T15:00:00",
+ "modified": "2026-12-11T15:00:00",
+ "excerpt": "El SG-SST genera mucha documentación y seguimiento. Así debe ser un software que ayude a las empresas y a los profesionales de SST a cumplir sin ahogarse en papeles.",
+ "category": "Software a la medida",
+ "image": {
+  "src": "/media/2026-12-sst-market-modulos.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Módulos de SST Market: gestión de riesgos y normas, prevención y capacitación, investigación y reportes"
+ },
+ "seo": {
+  "title": "Software SST en Colombia: qué debe tener | Agencia IDP",
+  "description": "Qué debe tener un software de Seguridad y Salud en el Trabajo en Colombia para el SG-SST: documentos, matriz de peligros, estándares mínimos e IA.",
+  "image": "/media/2026-12-sst-market-modulos.webp"
+ },
+ "html": "<p class=\"answer\"><strong>Un buen software de Seguridad y Salud en el Trabajo (SST) en Colombia debe ayudar a cumplir los estándares mínimos del SG-SST: centralizar documentos, mantener la matriz de peligros, programar actividades, registrar incidentes y medir indicadores.</strong> Hoy, además, puede usar inteligencia artificial para generar borradores de documentos y ahorrar horas de trabajo repetitivo al profesional de SST.</p>\n<p><em>Este artículo es informativo y no reemplaza la asesoría de un profesional SST con licencia vigente.</em></p>\n\n<h2>El marco normativo en pocas palabras</h2>\n<ul>\n<li><strong>Decreto 1072 de 2015:</strong> establece que todas las empresas deben implementar un Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST).</li>\n<li><strong>Resolución 0312 de 2019:</strong> define los estándares mínimos según tamaño y riesgo: 7 estándares para empresas de hasta 10 trabajadores en riesgo I a III, 21 para empresas de 11 a 50 en esos riesgos, y 60 para más de 50 trabajadores o riesgo IV y V.</li>\n<li><strong>Perfil del responsable:</strong> según el tamaño y riesgo de la empresa, quien diseña y ejecuta el sistema debe acreditar formación en SST, licencia vigente y el curso virtual de 50 horas del SG-SST.</li>\n<li><strong>Normas especiales:</strong> por ejemplo, el trabajo en alturas tiene su propia reglamentación y exige coordinadores certificados.</li>\n</ul>\n<p>Cumplir implica producir y mantener mucha documentación. Ahí es donde el software hace la diferencia.</p>\n\n<h2>Funciones esenciales de un software SST</h2>\n<figure><img alt=\"Módulo de investigación y reportes de SST Market\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-sst-market-reportes.webp\" width=\"1600\"/><figcaption>Módulos de investigación y reportes · app.sstmarket.co</figcaption></figure>\n<table><thead><tr><th>Función</th><th>Para qué sirve</th></tr></thead><tbody>\n<tr><td>Autoevaluación de estándares mínimos</td><td>Saber qué se cumple, qué falta y priorizar el plan de mejora</td></tr>\n<tr><td>Gestor documental con versiones</td><td>Política, objetivos, procedimientos y actas, siempre en su última versión</td></tr>\n<tr><td>Matriz de peligros y riesgos</td><td>Identificar, valorar y hacer seguimiento a los controles por proceso</td></tr>\n<tr><td>Matriz legal</td><td>Mantener las normas aplicables y su cumplimiento</td></tr>\n<tr><td>Plan anual de trabajo</td><td>Programar actividades, responsables y fechas con recordatorios</td></tr>\n<tr><td>Capacitaciones</td><td>Registro de asistencia, evaluaciones y certificados</td></tr>\n<tr><td>Incidentes y accidentes</td><td>Reporte, investigación y planes de acción con trazabilidad</td></tr>\n<tr><td>Indicadores</td><td>Frecuencia, severidad, ausentismo y cumplimiento del plan</td></tr>\n<tr><td>Comités</td><td>Actas y compromisos del COPASST o el vigía</td></tr>\n<tr><td>Proveedores y contratistas</td><td>Verificar documentos, afiliaciones y certificaciones vigentes</td></tr>\n</tbody></table>\n\n<h2>Dos usuarios, dos necesidades</h2>\n<figure><img alt=\"Profesionales de seguridad industrial en una planta, imagen de SST Market\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-sst-market-profesionales.webp\" width=\"1600\"/><figcaption>SST Market está pensado para el profesional en campo · app.sstmarket.co</figcaption></figure>\n<h3>La empresa</h3>\n<p>Quiere saber en qué porcentaje cumple, tener la evidencia lista para una visita y no depender de un archivo en el computador de una sola persona. También necesita contratar profesionales SST con requisitos verificables.</p>\n<h3>El profesional SST independiente</h3>\n<p>Suele atender varias empresas a la vez y su cuello de botella es la carga documental. En el <a href=\"/caso-de-exito-sst-market-marketplace-ia-venture-lab/\">caso de SST Market</a> lo confirmamos con datos: el mayor dolor del profesional no era solo conseguir clientes, sino gestionar su trabajo diario. Por eso la plataforma evolucionó hacia herramientas de gestión por suscripción, con un generador de documentos SST con IA.</p>\n\n<h2>Dónde ayuda la inteligencia artificial</h2>\n<ul>\n<li><strong>Borradores de documentos:</strong> políticas, procedimientos, programas y actas adaptados a la actividad de la empresa.</li>\n<li><strong>Consulta normativa:</strong> respuestas sobre requisitos con la fuente citada, idealmente con una arquitectura <a href=\"/que-es-rag-ia-sin-alucinaciones-empresas/\">RAG</a> que evite inventar normas.</li>\n<li><strong>Resúmenes:</strong> de investigaciones de incidentes, inspecciones o reuniones.</li>\n<li><strong>Clasificación:</strong> sugerir peligros y controles a partir de la descripción de un proceso.</li>\n</ul>\n<p>La regla de oro: la IA produce el borrador, el profesional SST lo revisa, lo ajusta y responde por él.</p>\n\n<h2>Qué preguntar antes de elegir o construir</h2>\n<ol>\n<li>¿Cubre los estándares que aplican a mi empresa según su tamaño y riesgo?</li>\n<li>¿Guarda versiones y evidencias con fecha y responsable?</li>\n<li>¿Envía alertas de vencimientos (exámenes, certificados, capacitaciones)?</li>\n<li>¿Funciona en celular para inspecciones en campo?</li>\n<li>¿Protege los datos personales y de salud de los trabajadores?</li>\n<li>¿Permite manejar varias empresas desde una cuenta, si eres consultor?</li>\n<li>¿Se integra con nómina, recursos humanos o el ERP?</li>\n</ol>\n\n<h2>¿Comprar o construir?</h2>\n<p>Si tu empresa tiene procesos estándar, una herramienta del mercado puede bastar. Si eres una consultora SST, una ARL, una empresa con operaciones de alto riesgo o un emprendedor que quiere lanzar su propio producto, un desarrollo a la medida te da control sobre los flujos, la marca y el modelo de negocio. Te ayudamos a decidir con nuestra guía de <a href=\"/software-a-medida-vs-software-caja-colombia/\">software a medida vs. software en caja</a>.</p>\n\n<h2>¿Quieres construir una solución SST?</h2>\n<p>En Agencia IDP construimos SST Market de la idea a las primeras ventas. Si quieres crear una plataforma para el sector, conoce nuestro servicio de <a href=\"/desarrollo-de-software-a-la-medida/\">desarrollo de software a la medida</a> o <a href=\"/contacto/\">escríbenos</a>.</p>",
+ "faqs": [
+  {
+   "q": "¿Qué norma regula el SG-SST en Colombia?",
+   "a": "El Decreto 1072 de 2015 (Decreto Único Reglamentario del Sector Trabajo) establece el Sistema de Gestión de Seguridad y Salud en el Trabajo, y la Resolución 0312 de 2019 define los estándares mínimos que debe cumplir cada empresa según su tamaño y nivel de riesgo."
+  },
+  {
+   "q": "¿Cuántos estándares mínimos debe cumplir una empresa?",
+   "a": "Según la Resolución 0312 de 2019: 7 estándares las empresas de 10 o menos trabajadores con riesgo I, II o III; 21 las de 11 a 50 trabajadores con esos riesgos; y 60 las de más de 50 trabajadores o con riesgo IV o V."
+  },
+  {
+   "q": "¿Un software reemplaza al responsable del SG-SST?",
+   "a": "No. El software organiza, recuerda y genera borradores, pero el diseño y la ejecución del sistema deben estar a cargo de una persona con la formación y licencia que exige la norma."
+  },
+  {
+   "q": "¿Para qué sirve la IA en la gestión de SST?",
+   "a": "Para generar borradores de documentos (políticas, procedimientos, matrices, actas), resumir normatividad y responder preguntas frecuentes, siempre con revisión de un profesional SST."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ministerio del Trabajo de Colombia",
+   "url": "https://www.mintrabajo.gov.co"
+  },
+  {
+   "label": "Decreto 1072 de 2015, Función Pública",
+   "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=72173"
+  },
+  {
+   "label": "SST Market",
+   "url": "https://sstmarket.co"
+  }
+ ]
+}

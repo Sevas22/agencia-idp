@@ -62,7 +62,9 @@ const filePosts = (): PostMeta[] => {
     .filter((p) => !mergedPosts[p.slug])
     .map((p) => ({ ...p, ...overrides.get(p.slug), html: undefined, faqs: undefined, sources: undefined }) as PostMeta)
   const added = [...overrides.values()].filter((p) => !base.some((b) => b.slug === p.slug)).map((p) => ({ ...p, html: undefined, faqs: undefined, sources: undefined }) as unknown as PostMeta)
-  return [...base, ...added].sort((a, b) => b.date.localeCompare(a.date))
+  // Los artículos con fecha futura quedan programados: aparecen solos cuando llega su fecha (ISR cada hora).
+  const now = Date.now()
+  return [...base, ...added].filter((p) => !p.date || new Date(`${p.date.slice(0, 19)}-05:00`).getTime() <= now).sort((a, b) => b.date.localeCompare(a.date))
 }
 
 const filePost = (slug: string): Post | null => {

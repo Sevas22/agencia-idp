@@ -3,6 +3,9 @@
 import { type FormEvent, useEffect, useRef, useState } from 'react'
 import { ArrowRight, Download, X } from 'lucide-react'
 import { SEO_API, site } from '@/lib/site'
+import { once, trackEvent, trackLead } from '@/lib/track'
+
+const PRICE_USD = 9.99
 
 type Scores = { promedio_general: number; seo_tecnico: number; geo: number; contenido: number }
 type Report = { dominio: string; pdf_url: string; scores?: Scores }
@@ -66,6 +69,9 @@ export function CheckoutForm({ submitLabel }: { submitLabel: string }) {
       if (!ok) throw new Error(data.detail || 'No pudimos conectar con el servidor.')
       const target = new URL(data.checkout_url)
       if (target.protocol !== 'https:') throw new Error('La dirección de pago no es válida.')
+      // Dejó nombre, correo y dominio: es un lead aunque no termine de pagar.
+      trackLead('diagnostico_pago')
+      trackEvent('begin_checkout', { currency: 'USD', value: PRICE_USD }, { event: 'InitiateCheckout', params: { currency: 'USD', value: PRICE_USD } })
       window.location.assign(target.href)
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Ocurrió un error. Vuelve a intentarlo.')
@@ -174,8 +180,16 @@ export function PaidReport() {
       try {
         const { ok, status, data } = await post('/api/verificar-pago', { session_id: sessionId })
         if (cancelled) return
-        if (ok) setReport(data)
-        else if (status === 402 && attempts < MAX) {
+        if (ok) {
+          setReport(data)
+          once(`purchase:${sessionId}`, () =>
+            trackEvent(
+              'purchase',
+              { transaction_id: sessionId ?? undefined, currency: 'USD', value: PRICE_USD },
+              { event: 'Purchase', params: { currency: 'USD', value: PRICE_USD } },
+            ),
+          )
+        } else if (status === 402 && attempts < MAX) {
           setMessage('Confirmando tu pago…')
           timer = setTimeout(verify, 2500)
         } else setFailure(data.detail || 'No pudimos generar el informe. Intenta recargar la página.')
@@ -224,6 +238,7 @@ export function FreeDiagnostic() {
     try {
       const { ok, data } = await post('/api/diagnostico', readLead(event.currentTarget))
       if (!ok) throw new Error(data.detail || 'No se pudo generar el diagnóstico.')
+      trackLead('diagnostico_gratis')
       setReport(data)
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Ocurrió un error. Inténtalo de nuevo.')

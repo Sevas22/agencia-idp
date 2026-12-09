@@ -1,0 +1,48 @@
+{
+ "slug": "que-es-rag-ia-sin-alucinaciones-empresas",
+ "title": "Qué es RAG y cómo evita que la IA invente respuestas en tu empresa",
+ "date": "2026-12-09T15:00:00",
+ "modified": "2026-12-09T15:00:00",
+ "excerpt": "RAG (generación aumentada por recuperación) hace que la IA responda a partir de tus documentos y no de su memoria. Es la base de los asistentes confiables para empresas.",
+ "category": "IA y automatización",
+ "image": {
+  "src": "/media/2026-12-hermes-ia-general-vs-hermes.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Comparación de Hermes frente a una IA general"
+ },
+ "seo": {
+  "title": "Qué es RAG: IA que responde con tus fuentes | Agencia IDP",
+  "description": "RAG conecta un modelo de IA con los documentos de tu empresa para que responda con fuentes verificables. Qué es, cómo funciona, cuándo usarlo y qué cuesta.",
+  "image": "/media/2026-12-hermes-ia-general-vs-hermes.webp"
+ },
+ "html": "<p class=\"answer\"><strong>RAG (generación aumentada por recuperación) es una técnica que hace que un modelo de inteligencia artificial responda a partir de documentos que tú controlas, en lugar de su memoria general.</strong> Antes de contestar, el sistema busca los fragmentos relevantes en tu base de conocimiento y se los entrega al modelo. Así las respuestas se pueden verificar y se reduce el riesgo de que la IA invente datos.</p>\n\n<h2>El problema: la IA responde con seguridad, aunque no sepa</h2>\n<p>Un modelo de lenguaje como los que usan ChatGPT o Gemini aprende patrones de enormes cantidades de texto. Cuando le preguntas algo que no sabe bien, no se queda callado: genera la respuesta que \"suena\" más probable. A eso se le llama alucinación. Puede citar un artículo de ley que no existe, inventar el precio de un producto o mezclar dos políticas internas.</p>\n<p>En una conversación casual es una molestia. En una empresa es un riesgo: un asesor comercial que da un precio equivocado, un agente de soporte que promete una garantía que no existe o, como vimos con <a href=\"/caso-de-exito-hermes-plataforma-legaltech-ia/\">Hermes</a>, un asistente jurídico que cita jurisprudencia falsa.</p>\n\n<h2>Cómo funciona RAG, paso a paso</h2>\n<ol>\n<li><strong>Preparar los documentos.</strong> Manuales, contratos, fichas de producto, políticas o normas se dividen en fragmentos pequeños.</li>\n<li><strong>Convertirlos en vectores.</strong> Cada fragmento se transforma en un vector (embedding), una representación numérica de su significado, y se guarda en una base de datos vectorial.</li>\n<li><strong>Buscar por significado.</strong> Cuando llega una pregunta, también se convierte en vector y el sistema encuentra los fragmentos más parecidos, aunque no usen las mismas palabras.</li>\n<li><strong>Responder con contexto.</strong> El modelo recibe la pregunta junto con esos fragmentos y la instrucción de responder solo con ellos.</li>\n<li><strong>Mostrar la fuente.</strong> La respuesta incluye de qué documento salió, para que el usuario pueda verificarla.</li>\n</ol>\n<p>El concepto lo popularizó un artículo de investigación de 2020 de Lewis y otros autores, y hoy es la arquitectura más usada para asistentes empresariales.</p>\n\n<h2>RAG frente a otras opciones</h2>\n<table><thead><tr><th>Opción</th><th>Cuándo sirve</th><th>Limitación</th></tr></thead><tbody>\n<tr><td>Usar un chat de IA genérico</td><td>Tareas generales: redactar, resumir, idear</td><td>No conoce tu información y puede inventar</td></tr>\n<tr><td>Pegar documentos en el chat</td><td>Consultas puntuales sobre pocos archivos</td><td>No escala, no controla accesos ni versiones</td></tr>\n<tr><td>Ajustar (fine-tuning) un modelo</td><td>Enseñar un estilo o formato muy específico</td><td>Costoso y lento de actualizar con datos nuevos</td></tr>\n<tr><td>RAG</td><td>Responder sobre información propia que cambia</td><td>Depende de la calidad de los documentos</td></tr>\n</tbody></table>\n\n<h2>Casos de uso en empresas colombianas</h2>\n<ul>\n<li><strong>Servicio al cliente:</strong> un agente que responde con las políticas, precios y fichas vigentes. Lo explicamos en <a href=\"/automatizar-servicio-al-cliente-ia-colombia/\">cómo automatizar el servicio al cliente con IA</a>.</li>\n<li><strong>Equipos comerciales:</strong> un asistente que consulta catálogos, condiciones y casos de éxito antes de una reunión.</li>\n<li><strong>Recursos humanos:</strong> respuestas sobre reglamento interno, beneficios y procesos.</li>\n<li><strong>Sectores regulados:</strong> derecho, salud, seguridad y salud en el trabajo o finanzas, donde cada respuesta debe tener respaldo. Por ejemplo, en <a href=\"/inteligencia-artificial-para-abogados-colombia/\">IA para abogados</a>.</li>\n<li><strong>Operación:</strong> manuales técnicos y procedimientos disponibles para el equipo en campo.</li>\n</ul>\n\n<h2>Qué hace que un sistema RAG sea confiable</h2>\n<figure><img alt=\"Consulta en Hermes: la respuesta muestra las fuentes consultadas, como la Ley 80 de 1993 y el Consejo de Estado\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-hermes-consulta-con-fuentes.webp\" width=\"1600\"/><figcaption>Ejemplo real de RAG: cada respuesta de Hermes enlaza sus fuentes · hermeslegal.ai</figcaption></figure>\n<ul>\n<li><strong>Fuentes curadas.</strong> Si la base tiene documentos viejos o contradictorios, la IA los repetirá. Alguien debe ser dueño del contenido.</li>\n<li><strong>Instrucción de \"no sé\".</strong> El sistema debe decir que no encontró respaldo en lugar de improvisar.</li>\n<li><strong>Citas visibles.</strong> Cada respuesta muestra el documento y el fragmento de origen.</li>\n<li><strong>Permisos.</strong> Un usuario solo debe recuperar documentos que tiene derecho a ver.</li>\n<li><strong>Evaluación continua.</strong> Un conjunto de preguntas de prueba con respuestas correctas para medir la calidad antes y después de cada cambio.</li>\n<li><strong>Control de costos.</strong> Medir tokens y consultas por usuario. En Hermes, el backoffice audita ese consumo en tiempo real para proteger el margen.</li>\n</ul>\n\n<h2>Qué se necesita para implementarlo</h2>\n<table><thead><tr><th>Componente</th><th>Ejemplos</th></tr></thead><tbody>\n<tr><td>Base vectorial</td><td>PostgreSQL con pgvector, u otras bases especializadas</td></tr>\n<tr><td>Modelo de embeddings</td><td>Modelos de OpenAI u otros proveedores</td></tr>\n<tr><td>Modelo de lenguaje</td><td>GPT, Claude, Gemini u modelos abiertos</td></tr>\n<tr><td>Ingesta</td><td>Procesos que cargan y actualizan documentos, incluso audios transcritos</td></tr>\n<tr><td>Interfaz</td><td>Chat web, WhatsApp o integración en tu software</td></tr>\n</tbody></table>\n<p>Una buena práctica es empezar con un piloto acotado: un tipo de documento, un grupo de usuarios y unas 50 preguntas reales para medir. Si funciona, se amplía. Es la misma lógica de <a href=\"/agentes-de-ia-que-son-como-implementar-empresa-2026/\">implementar agentes de IA</a> paso a paso.</p>\n\n<h2>¿Quieres un asistente que responda con tu información?</h2>\n<p>En Agencia IDP diseñamos y construimos arquitecturas RAG a la medida, como la de Hermes. Conoce nuestro servicio de <a href=\"/automatizaciones-con-ia/\">automatizaciones con IA</a> o <a href=\"/contacto/\">cuéntanos qué información quieres poner a trabajar</a>.</p>",
+ "faqs": [
+  {
+   "q": "¿Qué significa RAG?",
+   "a": "Retrieval-Augmented Generation, o generación aumentada por recuperación: antes de responder, el sistema busca los fragmentos relevantes en una base de documentos y se los entrega al modelo de IA para que responda a partir de ellos."
+  },
+  {
+   "q": "¿RAG elimina por completo las alucinaciones?",
+   "a": "Las reduce de forma importante, sobre todo si el sistema obliga a citar la fuente y a decir 'no sé' cuando no encuentra respaldo. Ningún sistema de IA es infalible, por eso conviene mostrar siempre la fuente al usuario."
+  },
+  {
+   "q": "¿Qué diferencia hay entre RAG y entrenar un modelo?",
+   "a": "Entrenar o ajustar un modelo cambia su comportamiento y es costoso de actualizar. RAG no toca el modelo: actualiza la base de documentos, así que la información nueva queda disponible de inmediato."
+  },
+  {
+   "q": "¿Qué necesita una empresa para implementar RAG?",
+   "a": "Documentos confiables y organizados, una base de datos vectorial (por ejemplo PostgreSQL con pgvector), un modelo de lenguaje y una interfaz que muestre las fuentes de cada respuesta."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "url": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+   "label": "pgvector: búsqueda vectorial para PostgreSQL",
+   "url": "https://github.com/pgvector/pgvector"
+  }
+ ]
+}

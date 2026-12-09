@@ -1,0 +1,52 @@
+{
+ "slug": "caso-de-exito-hermes-plataforma-legaltech-ia",
+ "title": "Caso de éxito Hermes: plataforma LegalTech con IA en 12 semanas",
+ "date": "2026-12-09T09:00:00",
+ "modified": "2026-12-09T09:00:00",
+ "excerpt": "Diseñamos y construimos Hermes, una plataforma SaaS para abogados colombianos que une consulta jurídica con IA, redacción, transcripción y vigilancia de procesos en un solo lugar.",
+ "category": "IA y automatización",
+ "image": {
+  "src": "/media/2026-12-hermes-inicio.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Página de inicio de Hermes, plataforma de inteligencia jurídica para Colombia"
+ },
+ "seo": {
+  "title": "Caso Hermes: LegalTech con IA en 12 semanas | Agencia IDP",
+  "description": "Cómo Agencia IDP diseñó y construyó Hermes, la plataforma con IA para abogados en Colombia: RAG, transcripción, vigilancia procesal y cerca de 60 % de ahorro.",
+  "image": "/media/2026-12-hermes-inicio.webp"
+ },
+ "html": "<p class=\"answer\"><strong>Hermes es una plataforma SaaS con inteligencia artificial para abogados colombianos que Agencia IDP conceptualizó, diseñó y construyó desde cero en 12 semanas.</strong> Reúne en un solo lugar la consulta jurídica con IA, la redacción de documentos, la transcripción de audiencias y la vigilancia de procesos. Para el usuario final significa pagar cerca de 60 % menos que con herramientas separadas.</p>\n\n<table><thead><tr><th>Ficha del proyecto</th><th></th></tr></thead><tbody>\n<tr><td>Cliente</td><td><a href=\"https://hermeslegal.ai\" target=\"_blank\" rel=\"noopener\">Hermes (hermeslegal.ai)</a></td></tr>\n<tr><td>Industria</td><td>LegalTech, SaaS B2B y B2C</td></tr>\n<tr><td>Alcance</td><td>Consultoría estratégica, branding y manual de marca, UX/UI en Figma, arquitectura RAG, desarrollo full stack, nube y QA</td></tr>\n<tr><td>Metodología</td><td>Scrum: Fase 0 + 5 sprints de dos semanas</td></tr>\n<tr><td>Tiempo total</td><td>12 semanas, de la idea a producción</td></tr>\n</tbody></table>\n\n<h2>El desafío: un abogado, cinco herramientas</h2>\n<p>En Colombia, el día a día de un abogado está repartido en herramientas que no hablan entre sí. Una para consultar normas y jurisprudencia, otra para transcribir audiencias, otra para vigilar procesos en la Rama Judicial, más el editor de texto y los portales oficiales. Cada una cobra su propia suscripción: sumadas, rondan los COP 500.000 al mes.</p>\n<p>Además del costo, había dos barreras para que el sector adoptara la IA:</p>\n<ul>\n<li><strong>Las alucinaciones.</strong> Los asistentes de IA generalistas pueden inventar artículos, sentencias o normas con total seguridad. En derecho, un error así no es una molestia: es un riesgo profesional.</li>\n<li><strong>La fricción.</strong> Saltar entre portales, editores y plataformas de monitoreo exige tiempo. La nueva herramienta tenía que aprenderse en minutos y guiar al usuario paso a paso.</li>\n</ul>\n<p>El reto para Agencia IDP fue crear una plataforma que uniera todo ese ecosistema en un entorno confiable, rápido y a un precio accesible para abogados independientes, firmas e instituciones.</p>\n\n<h2>Cómo lo abordamos</h2>\n<h3>Fase 0: consultoría y alineación antes del código</h3>\n<p>Antes de escribir una línea de código validamos el modelo de negocio SaaS, definimos las historias de usuario, construimos prototipos interactivos en Figma y diseñamos una arquitectura capaz de crecer. Es la misma lógica de nuestra fase <a href=\"/design-sprint-ideacion-de-producto/\">Idear</a>: decidir qué construir con evidencia, no con suposiciones.</p>\n<p>Como valor agregado, fuera del alcance inicial, asumimos también la construcción de la marca: análisis, identidad visual y manual de marca completo.</p>\n<h3>Cinco sprints hasta producción</h3>\n<p>El desarrollo se ejecutó con Scrum en cinco sprints de dos semanas. Cada sprint terminó con una entrega funcional revisada por el cliente, lo que permitió ajustar prioridades sin perder el control del cronograma.</p>\n\n<h2>Qué hace Hermes</h2>\n<figure><img alt=\"Consulta en Hermes: la respuesta muestra las fuentes consultadas, como la Ley 80 de 1993 y el Consejo de Estado\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-hermes-consulta-con-fuentes.webp\" width=\"1600\"/><figcaption>Hermes responde con las fuentes que consultó · hermeslegal.ai</figcaption></figure>\n<ul>\n<li><strong>Cerebro jurídico con IA.</strong> Un motor de consulta basado en <a href=\"/que-es-rag-ia-sin-alucinaciones-empresas/\">generación aumentada por recuperación (RAG)</a> sobre jurisprudencia vectorizada en derecho civil, laboral y de contratos. Cada respuesta se apoya en fuentes que el abogado puede verificar.</li>\n<li><strong>Redacción asistida.</strong> Un editor que genera demandas, tutelas, contratos y contestaciones a partir de plantillas estructuradas.</li>\n<li><strong>Audio y video a texto.</strong> Las grabaciones de audiencias y reuniones se transcriben con Whisper y se exportan a un .docx editable.</li>\n<li><strong>Vigilancia procesal.</strong> Consultas periódicas a fuentes oficiales como la Rama Judicial, la Corte Suprema de Justicia, la Corte Constitucional, TIBA, Samay, SECOP y las superintendencias, con alertas automáticas por WhatsApp y correo.</li>\n<li><strong>Cuentas y suscripciones.</strong> Autenticación segura, perfiles diferenciados y administración de planes.</li>\n<li><strong>Backoffice de rentabilidad.</strong> Un panel para gestionar usuarios, actualizar las bibliotecas jurídicas y auditar en tiempo real el consumo de tokens, APIs de IA y almacenamiento, con una política de uso justo.</li>\n</ul>\n\n<h2>Tecnología</h2>\n<figure><img alt=\"Fuentes que conecta Hermes: Corte Constitucional, Consejo de Estado, Corte Suprema, normativa, SUIN-Juriscol y Rama Judicial\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-hermes-fuentes-juridicas.webp\" width=\"1600\"/><figcaption>Fuentes jurídicas que conecta Hermes · hermeslegal.ai</figcaption></figure>\n<p>La plataforma salió a producción preparada para manejar una base inicial de hasta 300.000 documentos jurídicos.</p>\n<table><thead><tr><th>Capa</th><th>Tecnologías</th></tr></thead><tbody>\n<tr><td>IA y datos</td><td>OpenAI (GPT y embeddings), Whisper, PostgreSQL con pgvector y observabilidad de IA</td></tr>\n<tr><td>Backend</td><td>Contenedores Docker, caché en Redis, documentos en S3 y CI/CD automatizado</td></tr>\n<tr><td>Frontend</td><td>Diseño en Figma con asistentes guiados, desplegado en nube optimizada para baja latencia</td></tr>\n</tbody></table>\n\n<h2>Resultados</h2>\n<table><thead><tr><th>Indicador</th><th>Resultado</th></tr></thead><tbody>\n<tr><td>Ahorro para el usuario</td><td>Cerca de 60 % al mes: de unos COP 500.000 en suscripciones separadas al plan Profesional Plus de COP 199.000</td></tr>\n<tr><td>Centralización</td><td>Todo el flujo legal en un solo entorno, en lugar de tres o más plataformas</td></tr>\n<tr><td>Confiabilidad</td><td>Respuestas apoyadas en bibliotecas jurídicas propias y fuentes oficiales</td></tr>\n<tr><td>Velocidad</td><td>12 semanas desde la estrategia y el diseño hasta producción</td></tr>\n<tr><td>Rentabilidad</td><td>Margen protegido gracias al control detallado del costo de IA y almacenamiento</td></tr>\n</tbody></table>\n\n<h2>Qué aprendimos</h2>\n<ul>\n<li><strong>En sectores regulados, la confianza es el producto.</strong> Un asistente que cita su fuente vale más que uno que responde rápido.</li>\n<li><strong>El costo de la IA se diseña desde el día uno.</strong> Sin medir tokens por usuario, un plan de suscripción puede perder dinero con cada cliente activo.</li>\n<li><strong>Unificar es una propuesta de valor por sí misma.</strong> El abogado no compró \"IA\": compró dejar de pagar y saltar entre cinco herramientas.</li>\n</ul>\n<p>Si quieres conocer otro proyecto con un camino distinto, lee el <a href=\"/caso-de-exito-sst-market-marketplace-ia-venture-lab/\">caso de SST Market</a>, donde validamos y pivotamos un modelo de negocio en el mercado real.</p>\n\n<h2>¿Tienes un producto así en mente?</h2>\n<p>En Agencia IDP diseñamos y construimos plataformas SaaS y arquitecturas de IA a la medida, con un equipo propio en Medellín. Conoce nuestro servicio de <a href=\"/desarrollo-de-software-a-la-medida/\">desarrollo de software a la medida</a> o de <a href=\"/automatizaciones-con-ia/\">automatizaciones con IA</a>, o <a href=\"/contacto/\">agenda una conversación</a> sobre tu proyecto.</p>",
+ "faqs": [
+  {
+   "q": "¿Qué es Hermes?",
+   "a": "Hermes (hermeslegal.ai) es una plataforma SaaS para abogados, firmas e instituciones en Colombia que reúne consulta jurídica con IA, redacción asistida, transcripción de audiencias y vigilancia de procesos judiciales."
+  },
+  {
+   "q": "¿Cuánto tiempo tomó construir Hermes?",
+   "a": "12 semanas: una Fase 0 de consultoría, diseño y arquitectura, y cinco sprints de dos semanas hasta el despliegue en producción."
+  },
+  {
+   "q": "¿Cómo evita Hermes que la IA invente normas o jurisprudencia?",
+   "a": "Usa una arquitectura RAG: antes de responder, recupera fragmentos de bibliotecas jurídicas propias vectorizadas y de fuentes oficiales, y genera la respuesta a partir de ellos, con el respaldo normativo visible."
+  },
+  {
+   "q": "¿Cuánto ahorra un abogado con Hermes?",
+   "a": "Alrededor de 60 % al mes: pasa de unos COP 500.000 en suscripciones separadas al plan Profesional Plus de COP 199.000 mensuales."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hermes, plataforma LegalTech",
+   "url": "https://hermeslegal.ai"
+  },
+  {
+   "label": "Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "url": "https://arxiv.org/abs/2005.11401"
+  },
+  {
+   "label": "OpenAI Whisper",
+   "url": "https://github.com/openai/whisper"
+  }
+ ]
+}
