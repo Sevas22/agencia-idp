@@ -62,15 +62,31 @@ const filePosts = (): PostMeta[] => {
     .filter((p) => !mergedPosts[p.slug])
     .map((p) => ({ ...p, ...overrides.get(p.slug), html: undefined, faqs: undefined, sources: undefined }) as PostMeta)
   const added = [...overrides.values()].filter((p) => !base.some((b) => b.slug === p.slug)).map((p) => ({ ...p, html: undefined, faqs: undefined, sources: undefined }) as unknown as PostMeta)
-  // Los artículos con fecha futura quedan programados: aparecen solos cuando llega su fecha (ISR cada hora).
-  const now = Date.now()
-  return [...base, ...added].filter((p) => !p.date || new Date(`${p.date.slice(0, 19)}-05:00`).getTime() <= now).sort((a, b) => b.date.localeCompare(a.date))
+  return byDate([...base, ...added].filter(isLive))
 }
+
+// Fechas de archivo sin zona horaria = hora de Bogotá; las de la base ya traen zona.
+const timeOf = (date?: string | null) => (!date ? 0 : new Date(/[zZ]|[+-]\d\d:\d\d$/.test(date) ? date : `${date.slice(0, 19)}-05:00`).getTime())
+// Los artículos con fecha futura quedan programados: aparecen solos cuando llega su fecha (ISR cada hora).
+const isLive = (p: { date?: string | null }) => !p.date || timeOf(p.date) <= Date.now()
+const byDate = <T extends { date: string }>(posts: T[]) => posts.sort((a, b) => timeOf(b.date) - timeOf(a.date))
+
+// Artículos nuevos de content/blog-seo (no son versiones de uno importado de WordPress) que aún no
+// están en la base: se suman a los del panel /admin. Las versiones optimizadas siguen viniendo de la base.
+const newSeoPosts = () => {
+  const imported = new Set(read<PostMeta[]>('posts-index.json').map((p) => p.slug))
+  return seoPosts().filter((p) => !imported.has(p.slug) && p.title && p.date)
+}
+const seoOnlyPosts = (dbSlugs: Set<string>): PostMeta[] =>
+  newSeoPosts()
+    .filter((p) => !dbSlugs.has(p.slug) && isLive(p))
+    .map((p) => ({ ...p, html: undefined, faqs: undefined, sources: undefined }) as unknown as PostMeta)
 
 const filePost = (slug: string): Post | null => {
   const override = seoPosts().find((p) => p.slug === slug)
   const file = path.join(process.cwd(), 'content', 'posts', `${slug}.json`)
   if (!override && !existsSync(file)) return null
+  if (override && !isLive(override)) return null
   return { ...(existsSync(file) ? read<Post>(`posts/${slug}.json`) : ({} as Post)), ...override }
 }
 
@@ -89,13 +105,14 @@ const fromDb = (p: DbPost): Post => ({
 })
 
 /**
- * Los artículos viven en Postgres y se editan desde /admin. Si la base no está configurada
- * o no responde, el sitio sigue funcionando con los archivos de content/.
+ * Los artículos viven en Postgres y se editan desde /admin; los de content/blog-seo que no estén
+ * en la base se suman a la lista. Si la base no está configurada o no responde, se usan los archivos.
  */
 export const getPosts = cache(async (): Promise<PostMeta[]> => {
   if (!hasDatabase()) return filePosts()
   try {
-    return (await listPublished()).map(fromDb)
+    const fromBase = (await listPublished()).map(fromDb)
+    return byDate([...fromBase, ...seoOnlyPosts(new Set(fromBase.map((p) => p.slug)))])
   } catch (error) {
     console.error('No se pudo leer el blog desde la base; se usan los archivos.', error)
     return filePosts()
@@ -106,7 +123,8 @@ export const getPost = cache(async (slug: string): Promise<Post | null> => {
   if (!hasDatabase()) return filePost(slug)
   try {
     const post = await findPublished(slug)
-    return post ? fromDb(post) : null
+    if (post) return fromDb(post)
+    return newSeoPosts().some((p) => p.slug === slug) ? filePost(slug) : null
   } catch (error) {
     console.error('No se pudo leer el artículo desde la base; se usa el archivo.', error)
     return filePost(slug)
