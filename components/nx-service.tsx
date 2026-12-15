@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { getClients, getProjects } from '@/lib/showcase'
 import { pathOf } from '@/lib/i18n'
 import { getLang, t } from '@/lib/lang'
+import { site } from '@/lib/site'
 import { Btn, Html, Label } from './nx'
 import { LogoMarquee } from './logo-marquee'
 import { ProjectRail } from './project-rail'
@@ -19,7 +20,7 @@ export function ServiceHero({ label, title, html, children, aside }: { label: st
       {html && <Html html={html} className="nx-lead" />}
       {children ?? (
         <div className="nx-actions">
-          <Btn href="#agenda">{t('Agenda una llamada', 'Book a call')}</Btn>
+          <Btn href={site.calendar}>{t('Agenda una reunión', 'Book a meeting')}</Btn>
         </div>
       )}
     </>

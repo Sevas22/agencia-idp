@@ -10,7 +10,7 @@ export const site = {
   startProject: 'https://wa.link/sehwqr',
   servicesLink: 'https://wa.link/vffq7f',
   planLink: 'https://wa.link/2it4kx',
-  calendar: 'https://calendar.app.google/ciKLGNygJKw5JqKeA',
+  calendar: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ21u9G4wLCgER87BeMPR86SS_flbp9EmjmCLpg6OsxDsYab1J-qSXKS2Ir29JfKD98h6t8fJ1L4',
   // Misma agenda de Google en su versión para incrustar en la página.
   calendarEmbed: 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ21u9G4wLCgER87BeMPR86SS_flbp9EmjmCLpg6OsxDsYab1J-qSXKS2Ir29JfKD98h6t8fJ1L4?gv=true',
   contactForm: 'https://pushleads.co/f/form_1787838991732_03ram8qt2col',

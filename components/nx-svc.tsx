@@ -4,6 +4,7 @@ import type { Img } from '@/lib/content'
 import { Btn, Html, Label, Pic } from './nx'
 import { SmartLink } from './smart-link'
 import { t } from '@/lib/lang'
+import { site } from '@/lib/site'
 
 /**
  * Bloques del rediseño de las páginas de servicio (2026-11-13).
@@ -138,8 +139,8 @@ export function CtaButtons({ href, text }: { href: string; text: string }) {
   return (
     <>
       <Btn href={href}>{text}</Btn>
-      <Btn href="#agenda" variant="white">
-        {t('Agenda una llamada', 'Book a call')}
+      <Btn href={site.calendar} variant="white">
+        {t('Agenda una reunión', 'Book a meeting')}
       </Btn>
     </>
   )

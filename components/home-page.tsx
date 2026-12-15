@@ -81,7 +81,7 @@ export async function HomePage() {
               <li>{t('Nuevos modelos de negocio digitales', 'New digital business models')}</li>
             </ul>
             <div className="nx-actions">
-              <Btn href="#agenda">{t('Agenda una llamada', 'Book a call')}</Btn>
+              <Btn href={site.calendar}>{t('Agenda una reunión', 'Book a meeting')}</Btn>
               <Btn href={casesPath} variant="white">
                 {t('Ver casos de éxito', 'See case studies')}
               </Btn>

@@ -289,8 +289,8 @@ export function getFaqGroups(lang: Lang): FaqGroup[] {
         {
           q: p('¿Cómo los contacto?', 'How do I contact you?'),
           a: p(
-            `<p>Por WhatsApp al +57 315 988 2094, por correo a afranco@idpagency.co o agendando una llamada gratuita al final de esta página. También puedes escribir desde ${link(to('contact'), 'la página de contacto')}.</p>`,
-            `<p>On WhatsApp at +57 315 988 2094, by email at afranco@idpagency.co or by booking a free call at the bottom of this page. You can also write to us from ${link(to('contact'), 'the contact page')}.</p>`,
+            `<p>Por WhatsApp al +57 315 988 2094, por correo a afranco@idpagency.co o agendando una reunión gratuita al final de esta página. También puedes escribir desde ${link(to('contact'), 'la página de contacto')}.</p>`,
+            `<p>On WhatsApp at +57 315 988 2094, by email at afranco@idpagency.co or by booking a free meeting at the bottom of this page. You can also write to us from ${link(to('contact'), 'the contact page')}.</p>`,
           ),
         },
       ],

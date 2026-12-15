@@ -76,7 +76,7 @@ const phases: Record<PhaseKey, Record<Lang, Copy> & { name: Record<Lang, string>
         { q: '¿Qué pasa después de la fase de ideación?', a: '<p>Con el alcance definido pasamos a la fase Desarrollar, donde construimos el MVP, y luego a Probar negocio, donde lo lanzamos al mercado real con nuestro Venture Lab.</p>' },
       ],
       ctaTitle: '¿Tienes una idea y no sabes por dónde empezar?',
-      ctaText: 'Agenda una llamada y te contamos cómo sería el sprint de ideación para tu proyecto.',
+      ctaText: 'Agenda una reunión y te contamos cómo sería el sprint de ideación para tu proyecto.',
     },
     en: {
       seoTitle: 'Design Sprint and Digital Product Ideation | Agencia IDP',
@@ -113,7 +113,7 @@ const phases: Record<PhaseKey, Record<Lang, Copy> & { name: Record<Lang, string>
         { q: 'What happens after ideation?', a: '<p>With the scope defined we move to the Develop phase, where we build the MVP, and then to Test the business, where we launch it in the real market with our Venture Lab.</p>' },
       ],
       ctaTitle: 'Have an idea but not sure where to start?',
-      ctaText: 'Book a call and we will walk you through the ideation sprint for your project.',
+      ctaText: 'Book a meeting and we will walk you through the ideation sprint for your project.',
     },
   },
   develop: {
@@ -243,7 +243,7 @@ const phases: Record<PhaseKey, Record<Lang, Copy> & { name: Record<Lang, string>
         { q: '¿Qué pasa al final del Venture Lab?', a: '<p>Defines con datos el siguiente paso: escalar con confianza, ajustar el modelo o la audiencia, pivotear la solución o detener la idea antes de gastar más recursos.</p>' },
       ],
       ctaTitle: '¿Quieres saber si tu negocio funciona?',
-      ctaText: 'Agenda una llamada y te contamos cómo llevaríamos tu producto al mercado real.',
+      ctaText: 'Agenda una reunión y te contamos cómo llevaríamos tu producto al mercado real.',
     },
     en: {
       seoTitle: 'Venture Lab: Business Model Validation | Agencia IDP',
@@ -283,7 +283,7 @@ const phases: Record<PhaseKey, Record<Lang, Copy> & { name: Record<Lang, string>
         { q: 'What happens at the end of the Venture Lab?', a: '<p>You decide the next step with data: scale with confidence, adjust the model or audience, pivot the solution or stop the idea before spending more.</p>' },
       ],
       ctaTitle: 'Want to know if your business works?',
-      ctaText: 'Book a call and we will explain how we would take your product to the real market.',
+      ctaText: 'Book a meeting and we will explain how we would take your product to the real market.',
     },
   },
 }
@@ -353,7 +353,7 @@ export function PhasePage({ phase }: { phase: PhaseKey }) {
     <div className="nx-page">
       <ServiceHero label={c.label} title={c.h1} html={c.intro} aside={<PhaseNav current={phase} lang={lang} />}>
         <div className="nx-actions">
-          <Btn href="#agenda">{t('Agenda una llamada', 'Book a call')}</Btn>
+          <Btn href={site.calendar}>{t('Agenda una reunión', 'Book a meeting')}</Btn>
           <Btn href={`${pathOf('home', lang)}#metodologia`} variant="line">
             {t('Ver la metodología', 'See the methodology')}
           </Btn>

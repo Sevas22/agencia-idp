@@ -2,6 +2,7 @@ import type { Page } from '@/lib/content'
 import { Btn, FaqList, Html, Label, Pic } from './nx'
 import { RecentProjects, ServiceHero } from './nx-service'
 import { t } from '@/lib/lang'
+import { site } from '@/lib/site'
 import { BigCta, CtaButtons, FeatureGrid, HeroStats, HoverList, ProcessSteps, strip } from './nx-svc'
 
 // Los bloques vienen del importador; cada página los ubica según su composición.
@@ -26,8 +27,8 @@ export function Nearshore({ page }: { page: Page }) {
       <ServiceHero label={why[0].text} title={hero[1].text} html={hero[2].html} aside={<HeroStats items={statItems} />}>
         <div className="nx-actions">
           <Btn href={hero[3].href}>{hero[3].text}</Btn>
-          <Btn href="#agenda" variant="line">
-            {t('Agenda una llamada', 'Book a call')}
+          <Btn href={site.calendar} variant="line">
+            {t('Agenda una reunión', 'Book a meeting')}
           </Btn>
         </div>
       </ServiceHero>

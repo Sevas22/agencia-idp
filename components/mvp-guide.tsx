@@ -62,7 +62,7 @@ const copy = {
     ],
     ctaLabel: '¿Listo para validar?',
     ctaText: 'Cuéntanos tu idea y te proponemos el alcance de tu MVP.',
-    ctaBook: 'Agenda una llamada',
+    ctaBook: 'Agenda una reunión',
     ctaWa: 'Escríbenos por WhatsApp',
     faqs: [
       { q: '¿Qué es un MVP o producto mínimo viable?', a: '<p>Es la versión más simple y funcional de un producto digital que resuelve un problema concreto y se lanza con usuarios reales para validar si el negocio funciona antes de invertir en la versión completa.</p>' },
@@ -123,7 +123,7 @@ const copy = {
     ],
     ctaLabel: 'Ready to validate?',
     ctaText: 'Tell us your idea and we will propose the scope of your MVP.',
-    ctaBook: 'Book a call',
+    ctaBook: 'Book a meeting',
     ctaWa: 'Message us on WhatsApp',
     faqs: [
       { q: 'What is an MVP (minimum viable product)?', a: '<p>It is the simplest working version of a digital product that solves a specific problem and is launched with real users to validate whether the business works before investing in the full version.</p>' },
@@ -328,7 +328,7 @@ export function MvpGuide() {
                 <p>{c.ctaText}</p>
               </div>
               <div className="nx-actions">
-                <Btn href="#agenda">{c.ctaBook}</Btn>
+                <Btn href={site.calendar}>{c.ctaBook}</Btn>
                 <a className="nx-guide-link" href={site.whatsapp} target="_blank" rel="noopener noreferrer">
                   {c.ctaWa} <ArrowUpRight size={15} aria-hidden />
                 </a>

@@ -127,8 +127,8 @@ function Mvp({ page }: { page: Page }) {
       >
         <div className="nx-actions">
           <Btn href={what[2].href}>{t("Quiero mi MVP", "I want my MVP")}</Btn>
-          <Btn href="#agenda" variant="line">
-            {t("Agenda una llamada", "Book a call")}
+          <Btn href={site.calendar} variant="line">
+            {t("Agenda una reunión", "Book a meeting")}
           </Btn>
         </div>
       </ServiceHero>
@@ -399,8 +399,8 @@ function Automatizaciones({ page }: { page: Page }) {
                   <p className="nx-lead">{strip(intro)}</p>
                   <div className="nx-actions">
                     <Btn href={card.href ?? pathOf('contact', getLang())}>{card.cta ?? t('Necesito este servicio', 'I need this service')}</Btn>
-                    <Btn href="#agenda" variant={index % 2 ? 'white' : 'line'}>
-                      {t("Agenda una llamada", "Book a call")}
+                    <Btn href={site.calendar} variant={index % 2 ? 'white' : 'line'}>
+                      {t("Agenda una reunión", "Book a meeting")}
                     </Btn>
                   </div>
                 </div>
@@ -581,7 +581,7 @@ function SobreNosotros({ page }: { page: Page }) {
             <h1 className="nx-display">{top[1].text}</h1>
             <p className="nx-lead">{t("Diseñamos, desarrollamos y hacemos crecer productos digitales para empresas que quieren ir un paso más allá.", "We design, build and grow digital products for companies that want to go one step further.")}</p>
             <div className="nx-actions">
-              <Btn href="#agenda">{t("Agenda una llamada", "Book a call")}</Btn>
+              <Btn href={site.calendar}>{t("Agenda una reunión", "Book a meeting")}</Btn>
               <VideoLink text={t('Ver nuestro video', 'Watch our video')} />
             </div>
           </div>
@@ -721,8 +721,8 @@ function SobreNosotros({ page }: { page: Page }) {
           </dl>
           <div className="nx-actions">
             <Btn href={site.whatsapp}>{t("Inicia un proyecto", "Start a project")}</Btn>
-            <Btn href="#agenda" variant="white">
-              {t("Agenda una llamada", "Book a call")}
+            <Btn href={site.calendar} variant="white">
+              {t("Agenda una reunión", "Book a meeting")}
             </Btn>
           </div>
         </div>
@@ -952,8 +952,8 @@ function CasosExito({ page }: { page: Page }) {
       >
         <div className="nx-actions">
           <Btn href="#portafolio">{t("Ver portafolio", "View portfolio")}</Btn>
-          <Btn href="#agenda" variant="line">
-            {t("Agenda una llamada", "Book a call")}
+          <Btn href={site.calendar} variant="line">
+            {t("Agenda una reunión", "Book a meeting")}
           </Btn>
         </div>
       </ServiceHero>

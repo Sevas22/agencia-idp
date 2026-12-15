@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { formatDate, type PostMeta } from '@/lib/content'
 import { blogCategories, categoryByName, categoryPath } from '@/lib/blog-categories'
+import { site } from '@/lib/site'
 import { Btn, Label, Pic } from './nx'
 
 /** Tarjeta de artículo. `layout` cambia la forma: vertical, grande u horizontal compacta. */
@@ -101,8 +102,8 @@ export function BlogCta({ href = '/agentes-seo/', label = 'Diagnóstico SEO y GE
           </div>
           <div className="bl-cta-actions">
             <Btn href={href}>{label}</Btn>
-            <Btn href="/contacto/" variant="white">
-              Agenda una llamada
+            <Btn href={site.calendar} variant="white">
+              Agenda una reunión
             </Btn>
           </div>
         </div>

@@ -8,7 +8,7 @@ import { site, socials } from '@/lib/site'
 const channelsOf = () =>
   [
     { icon: 'whatsapp', title: 'WhatsApp', text: t('La forma más rápida de hablar con el equipo.', 'The fastest way to reach our team.'), cta: t('Escribir ahora', 'Message us'), href: site.whatsapp, external: true },
-    { icon: 'calendar', title: t('Agenda una llamada', 'Book a call'), text: t('Elige el horario que te sirva en nuestro calendario.', 'Pick a time that works for you on our calendar.'), cta: t('Ver horarios', 'See times'), href: '#agenda', external: false },
+    { icon: 'calendar', title: t('Agenda una reunión', 'Book a meeting'), text: t('Elige el horario que te sirva en nuestro calendario.', 'Pick a time that works for you on our calendar.'), cta: t('Ver horarios', 'See times'), href: site.calendar, external: true },
     { icon: 'mail', title: t('Correo', 'Email'), text: site.email, cta: t('Enviar correo', 'Send an email'), href: `mailto:${site.email}`, external: false },
   ] as const
 

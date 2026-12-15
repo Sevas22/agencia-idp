@@ -15,9 +15,9 @@ export function SiteFooter() {
       <section className="nx-schedule" id="agenda" data-theme="light">
         <div className="nx-wrap nx-schedule-grid">
           <div>
-            <p className="nx-label">{t('Agenda una llamada', 'Book a call')}</p>
+            <p className="nx-label">{t('Agenda una reunión', 'Book a meeting')}</p>
             <p className="nx-h2">{t('¡Hablemos de tu proyecto!', "Let's talk about your project")}</p>
-            <p className="nx-lead">{t('Elige el horario que te sirva. En la llamada:', 'Pick a time that works for you. On the call:')}</p>
+            <p className="nx-lead">{t('Elige el horario que te sirva. En la reunión:', 'Pick a time that works for you. In the meeting:')}</p>
             <ul className="nx-schedule-checks">
               <li>{t('Revisamos tu idea o el producto que ya tienes.', 'We review your idea or the product you already have.')}</li>
               <li>{t('Te decimos qué construir primero y qué puede esperar.', 'We tell you what to build first and what can wait.')}</li>
@@ -44,7 +44,7 @@ export function SiteFooter() {
             </a>
           </div>
           <div className="nx-calendar">
-            <iframe src={site.calendarEmbed} title={t('Agenda una llamada con Agencia IDP', 'Book a call with Agencia IDP')} loading="lazy" />
+            <iframe src={site.calendarEmbed} title={t('Agenda una reunión con Agencia IDP', 'Book a meeting with Agencia IDP')} loading="lazy" />
             <a href={site.calendar} target="_blank" rel="noopener noreferrer">
               {t('¿No carga el calendario? Ábrelo en una pestaña nueva', "Calendar not loading? Open it in a new tab")}
             </a>
