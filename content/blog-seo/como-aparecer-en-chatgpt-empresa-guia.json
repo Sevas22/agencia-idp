@@ -1,0 +1,60 @@
+{
+ "slug": "como-aparecer-en-chatgpt-empresa-guia",
+ "title": "Cómo aparecer en ChatGPT: qué revisar para que la IA encuentre y cite a tu empresa",
+ "date": "2026-12-18T09:00:00",
+ "modified": "2026-12-18T09:00:00",
+ "excerpt": "Qué rastreadores debes permitir, qué dice Google sobre llms.txt y cómo medir si las IA ya te mencionan. Con la documentación oficial y lo que hicimos en nuestro sitio.",
+ "category": "SEO y GEO",
+ "image": {
+  "src": "/media/2026-12-openai-rastreadores-chatgpt.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Documentación de OpenAI sobre sus rastreadores: OAI-SearchBot y GPTBot"
+ },
+ "seo": {
+  "title": "Cómo aparecer en ChatGPT: guía para empresas",
+  "description": "Qué rastreadores permitir, si llms.txt sirve o no, qué contenido se cita y cómo medir las visitas que llegan de ChatGPT. Guía con fuentes oficiales.",
+  "image": "/media/2026-12-openai-rastreadores-chatgpt.webp"
+ },
+ "html": "<p class=\"answer\"><strong>Para aparecer en las búsquedas de ChatGPT, tu sitio debe permitir el rastreador OAI-SearchBot y tener páginas que respondan con claridad lo que pregunta tu cliente.</strong> OpenAI advierte que los sitios que lo bloquean no se muestran en las respuestas de búsqueda. Permitirlo te hace elegible, pero nadie puede garantizarte que la IA te cite.</p>\n\n<h2>Paso 1. Revisa tu robots.txt</h2>\n<p>Abre <em>tudominio.com/robots.txt</em> en el navegador. Cada empresa de IA usa varios robots con funciones distintas, y es fácil confundirlos:</p>\n<table><thead><tr><th>Robot</th><th>Empresa</th><th>Para qué sirve</th><th>Si lo bloqueas</th></tr></thead><tbody>\n<tr><td>OAI-SearchBot</td><td>OpenAI</td><td>Mostrar sitios en la búsqueda de ChatGPT</td><td>No apareces en esas respuestas</td></tr>\n<tr><td>GPTBot</td><td>OpenAI</td><td>Recoger contenido para entrenar modelos</td><td>Indicas que no se use para entrenar; la búsqueda se controla aparte</td></tr>\n<tr><td>ChatGPT-User</td><td>OpenAI</td><td>Abrir una página cuando un usuario lo pide</td><td>OpenAI avisa que robots.txt puede no aplicar</td></tr>\n<tr><td>PerplexityBot</td><td>Perplexity</td><td>Mostrar y enlazar sitios en sus resultados</td><td>Pierdes visibilidad en Perplexity</td></tr>\n<tr><td>Claude-SearchBot</td><td>Anthropic</td><td>Mejorar los resultados de búsqueda de Claude</td><td>Puede bajar tu visibilidad en Claude</td></tr>\n</tbody></table>\n<p>Si no quieres que entrenen modelos con tu contenido, puedes bloquear GPTBot y permitir OAI-SearchBot. Son decisiones independientes:</p>\n<pre><code>User-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nDisallow: /</code></pre>\n<p>Según OpenAI, un cambio en robots.txt puede tardar unas 24 horas en reflejarse. En <a href=\"https://agenciaidp.com/robots.txt\" target=\"_blank\" rel=\"noopener\">nuestro sitio</a> decidimos permitir todos: vendemos servicios, y nos conviene que las IA nos conozcan. Un medio que vive de suscripciones puede decidir lo contrario.</p>\n<p><strong>No te quedes en robots.txt.</strong> Tu CDN o firewall también puede estar frenando robots sin que lo notes. Revisa sus reglas de bots.</p>\n\n<h2>Paso 2. Asegúrate de estar en Google</h2>\n<p>Las funciones de IA de Google, como los resúmenes y el Modo IA, usan páginas de su propio índice. Su guía oficial pide dos cosas:</p>\n<ul>\n<li>Que la página esté indexada y pueda mostrarse con un fragmento.</li>\n<li>Que el sitio esté incluido en las funciones de IA generativa en Search Console.</li>\n</ul>\n<p>Si una página no está indexada, no hay optimización para IA que la salve. Empieza por el informe de indexación de Search Console.</p>\n\n<h2>Paso 3. Ignora los trucos</h2>\n<figure><img alt=\"Guía de Google que desmiente mitos sobre llms.txt, fragmentar contenido y reescribir para la IA\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-google-guia-ia-generativa-mitos.webp\" width=\"1600\"/><figcaption>Google enumera lo que no hace falta hacer · developers.google.com</figcaption></figure>\n<p>Google publicó una lista de prácticas que puedes ignorar si tu objetivo es su buscador:</p>\n<table><thead><tr><th>Lo que se vende</th><th>Lo que dice Google</th></tr></thead><tbody>\n<tr><td>Crear un archivo llms.txt</td><td>La Búsqueda de Google no lo usa: ni ayuda ni perjudica</td></tr>\n<tr><td>Partir el contenido en trozos pequeños</td><td>No es un requisito; tampoco hay una longitud ideal</td></tr>\n<tr><td>Reescribir los textos para la IA</td><td>No hace falta un estilo especial</td></tr>\n<tr><td>Conseguir menciones artificiales</td><td>No ayuda tanto como parece, y hay sistemas contra el spam</td></tr>\n<tr><td>Agregar un Schema especial para IA</td><td>No existe; los datos estructurados siguen sirviendo para resultados enriquecidos</td></tr>\n</tbody></table>\n<p>Nosotros sí tenemos un <a href=\"https://agenciaidp.com/llms.txt\" target=\"_blank\" rel=\"noopener\">llms.txt</a>, porque cuesta poco mantenerlo y otros servicios pueden leerlo. Pero si alguien te cobra por ese archivo prometiendo que subirás en Google, desconfía.</p>\n\n<h2>Paso 4. Publica lo que solo tú puedes responder</h2>\n<p>Google insiste en el contenido que no es genérico: la experiencia propia aporta más que otro resumen de lo que ya está en internet. Para una empresa, eso suele ser:</p>\n<ul>\n<li><strong>Precios.</strong> Aunque sean rangos. \"Depende\" no se puede citar.</li>\n<li><strong>Casos con cifras.</strong> Qué problema había, qué se hizo y qué cambió. Así contamos <a href=\"/caso-de-exito-hermes-plataforma-legaltech-ia/\">cómo construimos Hermes en 12 semanas</a>.</li>\n<li><strong>Respuestas oficiales.</strong> Dónde estás, a quién atiendes, qué haces y qué no.</li>\n<li><strong>Cálculos propios.</strong> Por ejemplo, <a href=\"/cuanto-cuesta-chatbot-whatsapp-ia-colombia/\">cuánto cuesta un chatbot de WhatsApp en Colombia</a> con las tarifas reales de Meta.</li>\n</ul>\n<figure><img alt=\"Página de preguntas frecuentes de Agencia IDP con 33 respuestas sobre servicios, precios y forma de trabajo\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-agencia-idp-preguntas-frecuentes.webp\" width=\"1600\"/><figcaption>Nuestras 33 respuestas oficiales, agrupadas por tema · agenciaidp.com/preguntas-frecuentes</figcaption></figure>\n<p>Nosotros reunimos 33 respuestas en una <a href=\"/preguntas-frecuentes/\">página de preguntas frecuentes</a>. La idea es que, si una IA quiere saber cuánto cobramos o dónde estamos, encuentre la versión correcta y no tenga que deducirla.</p>\n\n<h2>Paso 5. Cuida lo que se dice de ti afuera</h2>\n<p>Usa el mismo nombre, dirección y teléfono en tu sitio, en Google Business Profile, en LinkedIn y en los directorios de tu sector. Google recomienda su perfil de empresa para que tus servicios aparezcan también en las respuestas con IA. Pide reseñas a clientes reales y nunca las compres.</p>\n\n<h2>Paso 6. Mide si funciona</h2>\n<ol>\n<li><strong>Visitas desde ChatGPT.</strong> OpenAI agrega <em>utm_source=chatgpt.com</em> a los enlaces de su búsqueda. En Google Analytics, filtra las sesiones por esa fuente.</li>\n<li><strong>Google con IA.</strong> Search Console permite ver cómo te encuentran en sus funciones de IA generativa.</li>\n<li><strong>Prueba manual.</strong> Escribe 10 o 20 preguntas reales de tus clientes y hazlas una vez al mes en ChatGPT, Gemini y Perplexity. Anota si te mencionan y qué fuentes citan.</li>\n</ol>\n<p>Las respuestas cambian entre un usuario y otro, así que fíjate en la tendencia y no en un resultado suelto. En las fuentes que citan hay una pista valiosa: son sitios donde te conviene estar.</p>\n\n<h2>Lista rápida</h2>\n<ul>\n<li>OAI-SearchBot permitido en robots.txt y en el firewall.</li>\n<li>Páginas clave indexadas en Google.</li>\n<li>Una página con precios o rangos.</li>\n<li>Al menos un caso con datos verificables.</li>\n<li>Preguntas frecuentes con respuestas directas.</li>\n<li>Nombre y datos iguales en todos tus perfiles.</li>\n<li>Una revisión mensual con las mismas preguntas.</li>\n</ul>\n<p>Si quieres entender primero la diferencia entre los dos enfoques, lee <a href=\"/geo-vs-seo-posicionamiento-google-inteligencia-artificial-2026/\">GEO vs SEO</a>.</p>\n\n<h2>¿Cómo está tu sitio hoy?</h2>\n<p>Nuestro <a href=\"/agentes-seo/\">diagnóstico SEO y GEO</a> revisa robots.txt, etiquetas, datos estructurados, velocidad y contenido. Si prefieres verlo con alguien del equipo, <a href=\"/contacto/\">escríbenos</a>.</p>",
+ "faqs": [
+  {
+   "q": "¿Cómo hago para que mi empresa aparezca en ChatGPT?",
+   "a": "Permite el rastreador OAI-SearchBot en tu robots.txt y en tu firewall, y publica páginas que respondan con datos concretos lo que preguntan tus clientes. Eso te hace elegible, pero no garantiza que ChatGPT te cite."
+  },
+  {
+   "q": "¿Sirve tener un archivo llms.txt?",
+   "a": "Para Google no: su guía oficial dice que la Búsqueda lo ignora y que ni ayuda ni perjudica. Puedes tenerlo para otros servicios que sí lo lean."
+  },
+  {
+   "q": "¿Si bloqueo GPTBot desaparezco de ChatGPT?",
+   "a": "No de la búsqueda. GPTBot se usa para entrenar modelos y OAI-SearchBot para mostrar sitios en la búsqueda. Cada uno se controla por separado."
+  },
+  {
+   "q": "¿Cómo sé si me llegan visitas desde ChatGPT?",
+   "a": "OpenAI agrega el parámetro utm_source=chatgpt.com a los enlaces de su búsqueda. Puedes filtrar esa fuente en Google Analytics."
+  }
+ ],
+ "sources": [
+  {
+   "label": "OpenAI: rastreadores y robots.txt",
+   "url": "https://developers.openai.com/api/docs/bots"
+  },
+  {
+   "label": "OpenAI: preguntas frecuentes para editores y desarrolladores",
+   "url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq"
+  },
+  {
+   "label": "Google: optimizar tu sitio para la IA generativa en la Búsqueda",
+   "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=es-419"
+  },
+  {
+   "label": "Perplexity: rastreadores",
+   "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+  },
+  {
+   "label": "Anthropic: rastreadores y cómo controlarlos",
+   "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+  }
+ ]
+}

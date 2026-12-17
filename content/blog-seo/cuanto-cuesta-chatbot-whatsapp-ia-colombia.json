@@ -1,0 +1,48 @@
+{
+ "slug": "cuanto-cuesta-chatbot-whatsapp-ia-colombia",
+ "title": "Cuánto cuesta un chatbot de WhatsApp con IA en Colombia: tarifas de Meta para 2027",
+ "date": "2026-12-17T14:00:00",
+ "modified": "2026-12-17T14:00:00",
+ "excerpt": "Meta sube el 1 de enero de 2027 tres de las tarifas de WhatsApp para Colombia. Estas son las cifras oficiales en pesos, con un ejemplo de factura mensual.",
+ "category": "IA y automatización",
+ "image": {
+  "src": "/media/2026-12-pushleads-agente-whatsapp.webp",
+  "width": 1600,
+  "height": 900,
+  "alt": "Agente de IA de Pushleads que atiende, agenda y confirma citas de clínicas por WhatsApp"
+ },
+ "seo": {
+  "title": "Cuánto cuesta un chatbot de WhatsApp con IA en Colombia",
+  "description": "Tarifas oficiales de Meta en pesos para Colombia, la subida del 1 de enero de 2027 y un ejemplo de lo que paga al mes una empresa por WhatsApp con IA.",
+  "image": "/media/2026-12-pushleads-agente-whatsapp.webp"
+ },
+ "html": "<p class=\"answer\"><strong>Un chatbot de WhatsApp con IA tiene tres costos: los mensajes que cobra Meta, el modelo de IA y la plataforma o el desarrollo.</strong> En Colombia, Meta cobra hoy COP 46,02 por mensaje de marketing y COP 2,95 por mensaje de utilidad, autenticación o servicio. Desde el 1 de enero de 2027, esos últimos tres pasan a COP 7,36.</p>\n\n<h2>Cuánto cobra Meta por mensaje en Colombia</h2>\n<p>Estas son las tarifas de lista para números colombianos, tomadas de las hojas en pesos que publica Meta:</p>\n<table><thead><tr><th>Categoría</th><th>Para qué se usa</th><th>Tarifa actual</th><th>Desde el 1 de enero de 2027</th></tr></thead><tbody>\n<tr><td>Marketing</td><td>Promociones, ofertas y carritos abandonados</td><td>COP 46,0227</td><td>COP 46,0227</td></tr>\n<tr><td>Utilidad</td><td>Confirmaciones de pedido, pago o cita</td><td>COP 2,9455</td><td>COP 7,3638</td></tr>\n<tr><td>Autenticación</td><td>Códigos de verificación</td><td>COP 2,9455</td><td>COP 7,3638</td></tr>\n<tr><td>Servicio</td><td>Respuestas a un cliente que te escribió</td><td>COP 2,9455</td><td>COP 7,3638</td></tr>\n</tbody></table>\n<p>En tres categorías, la tarifa nueva es 2,5 veces la actual. El mensaje de marketing no cambia y sigue siendo, por mucho, el más caro.</p>\n<figure><img alt=\"Documentación de Meta que anuncia el aumento de tarifas de utilidad, autenticación y servicio para Colombia desde el 1 de enero de 2027\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-meta-tarifas-whatsapp-colombia.webp\" width=\"1600\"/><figcaption>Meta anuncia el aumento para Colombia · developers.facebook.com, consultado el 17 de diciembre de 2026</figcaption></figure>\n<p>Dos detalles de la cuenta: Meta cobra el mensaje <strong>entregado</strong>, no el enviado, y la tarifa depende del país del número que lo recibe. Si le escribes a un cliente en Chile o Argentina, pagas la tarifa de ese país.</p>\n\n<h2>Qué mensajes no se cobran</h2>\n<ul>\n<li><strong>Los que escribe el cliente.</strong> Recibir mensajes no tiene costo.</li>\n<li><strong>Los primeros 1.000 mensajes de servicio del mes</strong>, por cada número de teléfono de la empresa. No se acumulan para el mes siguiente.</li>\n<li><strong>Los que envías a quien llegó por un anuncio de clic a WhatsApp</strong>, después de que les respondes. Esa ventana gratuita puede durar hasta 7 días.</li>\n</ul>\n<p>Muchas guías en internet todavía dicen que responder a los clientes siempre es gratis. La hoja de tarifas vigente desde el 1 de octubre de 2026 ya incluye un precio para los mensajes de servicio.</p>\n\n<h2>Ejemplo: cuánto paga una empresa al mes</h2>\n<p>Piensa en un negocio con un solo número que cada mes envía 3.000 respuestas a clientes, 1.000 confirmaciones y 2.000 promociones:</p>\n<table><thead><tr><th>Concepto</th><th>Mensajes cobrados</th><th>Costo hoy</th><th>Costo desde enero de 2027</th></tr></thead><tbody>\n<tr><td>Servicio (3.000 menos 1.000 gratis)</td><td>2.000</td><td>COP 5.891</td><td>COP 14.728</td></tr>\n<tr><td>Utilidad</td><td>1.000</td><td>COP 2.946</td><td>COP 7.364</td></tr>\n<tr><td>Marketing</td><td>2.000</td><td>COP 92.045</td><td>COP 92.045</td></tr>\n<tr><td><strong>Total Meta</strong></td><td><strong>5.000</strong></td><td><strong>COP 100.882</strong></td><td><strong>COP 114.137</strong></td></tr>\n</tbody></table>\n<p>En este caso la factura sube cerca de 13 %. Las promociones pesan más del 80 % del total, así que segmentar bien las campañas ahorra más que recortar respuestas de servicio. Es un cálculo con tarifas de lista: no incluye impuestos ni el recargo que pueda aplicar tu proveedor.</p>\n\n<h2>El segundo costo: la inteligencia artificial</h2>\n<figure><img alt=\"Categorías de mensajes de WhatsApp Business según la documentación de Meta\" decoding=\"async\" height=\"900\" loading=\"lazy\" src=\"/media/2026-12-meta-categorias-mensajes-whatsapp.webp\" width=\"1600\"/><figcaption>Desde julio de 2026, Meta suma la categoría Meta Business Agent · developers.facebook.com</figcaption></figure>\n<p>Hay dos caminos para que una IA responda en WhatsApp:</p>\n<ul>\n<li><strong>Meta Business Agent.</strong> Es el agente de la propia Meta. Cobra 2 USD por cada millón de tokens y, según su documentación, un mensaje suele costar entre 4 y 5 centavos de dólar. Para 3.000 respuestas serían entre 120 y 150 USD al mes. Aquí no aplican los 1.000 mensajes gratis.</li>\n<li><strong>Un agente propio o de un tercero.</strong> Pagas la tarifa de servicio de Meta más el consumo del modelo que elijas. El costo por respuesta depende del modelo, del largo de la conversación y de cuánta información consulta.</li>\n</ul>\n<p>Lo sensato es usar un modelo económico para las preguntas frecuentes y dejar uno avanzado para los casos complejos. Si tu agente va a responder con catálogos, políticas o precios, revisa <a href=\"/que-es-rag-ia-sin-alucinaciones-empresas/\">cómo RAG evita que la IA invente respuestas</a>.</p>\n\n<h2>El tercer costo: plataforma o desarrollo a la medida</h2>\n<table><thead><tr><th>Opción</th><th>Cuándo conviene</th><th>Qué pagas</th></tr></thead><tbody>\n<tr><td>Plataforma lista</td><td>Necesitas atender, agendar y hacer seguimiento con flujos comunes</td><td>Una mensualidad, más los mensajes de Meta</td></tr>\n<tr><td>Desarrollo a la medida</td><td>El agente debe consultar tu ERP, tu inventario o reglas propias</td><td>Un proyecto inicial, más nube, IA y mensajes</td></tr>\n<tr><td>Mixto</td><td>Quieres empezar rápido y conectar sistemas después</td><td>La mensualidad y las integraciones que sumes</td></tr>\n</tbody></table>\n<p>Para tener una referencia real: <a href=\"https://pushleads.co/pricing\" target=\"_blank\" rel=\"noopener\">Pushleads</a>, el CRM con agentes de IA que creamos en Agencia IDP, publica un plan gratuito con un agente y 300 créditos de IA al mes, y planes de pago desde 29 USD mensuales. Los mensajes de WhatsApp se pagan aparte, según la tarifa de Meta.</p>\n\n<h2>Cómo bajar la factura antes de enero</h2>\n<ol>\n<li><strong>Agrupa las respuestas.</strong> Tres mensajes cortos seguidos son tres cobros. Uno completo es uno.</li>\n<li><strong>Revisa tus plantillas.</strong> Si una confirmación lleva una promoción adentro, puede clasificarse como marketing, que cuesta 6 veces más que la utilidad con la tarifa de 2027.</li>\n<li><strong>Envía promociones solo a quien las espera.</strong> Es el rubro más caro de la factura.</li>\n<li><strong>Aprovecha los anuncios de clic a WhatsApp.</strong> Abren la ventana sin cobro por mensajes.</li>\n<li><strong>Mide por conversación resuelta,</strong> no por mensaje. Un agente barato que no resuelve termina costando más.</li>\n</ol>\n<p>Antes de automatizar, define qué debe seguir en manos de una persona. Lo explicamos en <a href=\"/automatizar-servicio-al-cliente-ia-colombia/\">cómo automatizar el servicio al cliente con IA</a>.</p>\n\n<h2>¿Cuánto costaría en tu empresa?</h2>\n<p>Con tres datos podemos estimarlo: cuántas conversaciones atiendes al mes, cuántas promociones envías y qué sistemas debe consultar el agente. Conoce nuestras <a href=\"/automatizaciones-con-ia/\">automatizaciones con IA</a> o <a href=\"/contacto/\">cuéntanos tu caso</a>.</p>",
+ "faqs": [
+  {
+   "q": "¿Cuánto cuesta un mensaje de WhatsApp Business en Colombia?",
+   "a": "Con las tarifas de lista vigentes desde el 1 de octubre de 2026, un mensaje de marketing cuesta COP 46,02 y uno de utilidad, autenticación o servicio cuesta COP 2,95. Desde el 1 de enero de 2027, los de utilidad, autenticación y servicio pasan a COP 7,36."
+  },
+  {
+   "q": "¿Responder a los clientes por WhatsApp es gratis?",
+   "a": "Solo hasta cierto punto. Meta no cobra los primeros 1.000 mensajes de servicio de cada mes por número de teléfono. Desde el mensaje 1.001 aplica la tarifa de servicio."
+  },
+  {
+   "q": "¿Cuánto cobra el agente de IA de Meta?",
+   "a": "Meta Business Agent cobra 2 USD por cada millón de tokens. Meta estima que un mensaje suele costar entre 4 y 5 centavos de dólar, según su complejidad."
+  },
+  {
+   "q": "¿Necesito la API para tener un chatbot con IA?",
+   "a": "Para conectar un agente propio o de un tercero con tus sistemas se usa la plataforma de WhatsApp Business, es decir, la API. La app gratuita sirve para una operación pequeña atendida por personas."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Meta: precios en la plataforma de WhatsApp Business",
+   "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
+  },
+  {
+   "label": "Pushleads: planes y precios",
+   "url": "https://pushleads.co/pricing"
+  }
+ ]
+}
